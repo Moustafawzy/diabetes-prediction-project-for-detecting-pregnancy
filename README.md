@@ -1,26 +1,46 @@
 # Diabetes Prediction Using Machine Learning
 
 ## Overview
-This project implements a machine learning system for diabetes prediction using various algorithms including Logistic Regression, Support Vector Machine (SVM), Random Forest, and Gradient Boosting. The system analyzes patient data to predict whether a patient has diabetes or not.
+This project implements a comprehensive machine learning system for diabetes prediction using various algorithms including Logistic Regression, Support Vector Machine (SVM), Random Forest, and Gradient Boosting. The system analyzes patient data to predict whether a patient has diabetes or not, with extensive data visualization and model evaluation capabilities.
 
 ## Features
-- **Data Analysis**: Comprehensive exploratory data analysis with visualizations
+- **Comprehensive Data Analysis**: Extensive exploratory data analysis with 15+ visualizations
 - **Multiple ML Models**: Implementation of 4 different machine learning algorithms
+- **Advanced Visualizations**: Correlation heatmaps, feature distributions, ROC curves, precision-recall curves
 - **Data Balancing**: Handles imbalanced datasets using Random Oversampling
-- **Interactive Prediction**: Command-line interface for predicting new patient outcomes
-- **Performance Metrics**: Accuracy, Recall, and F1-Score evaluation
+- **Interactive Prediction**: Enhanced command-line interface with risk assessment
+- **Performance Metrics**: Comprehensive evaluation including Accuracy, Precision, Recall, F1-Score, ROC AUC, and PR AUC
+- **Feature Importance Analysis**: Visual analysis of feature contributions
+- **Risk Level Assessment**: Probability-based risk categorization
+
+## Visualizations Included
+The project generates the following visualizations:
+
+### Data Analysis Visualizations
+- **Correlation Heatmap**: Feature correlation analysis
+- **Outcome Distribution**: Pie chart showing diabetes vs non-diabetes distribution
+- **Feature Distributions**: Violin plots showing feature distributions by outcome
+- **Age Analysis**: Histograms, boxplots, and age group analysis
+- **Glucose Analysis**: Scatter plots showing relationships between key features
+
+### Model Evaluation Visualizations
+- **Confusion Matrices**: For each model with clear labeling
+- **ROC Curves**: With AUC scores for probability-based models
+- **Precision-Recall Curves**: With AUC scores for imbalanced data evaluation
+- **Model Comparison**: Bar charts comparing all metrics across models
+- **Feature Importance**: Bar plots showing feature contributions for tree-based models
 
 ## Dataset
 The project uses the Pima Indians Diabetes Database which includes:
-- Pregnancies
-- Glucose
-- Blood Pressure
-- Skin Thickness
-- Insulin
-- BMI (Body Mass Index)
-- Diabetes Pedigree Function
-- Age
-- Outcome (Target variable: 0 = No Diabetes, 1 = Diabetes)
+- **Pregnancies**: Number of times pregnant
+- **Glucose**: Plasma glucose concentration (mg/dL)
+- **Blood Pressure**: Diastolic blood pressure (mm Hg)
+- **Skin Thickness**: Triceps skin fold thickness (mm)
+- **Insulin**: 2-Hour serum insulin (mu U/ml)
+- **BMI**: Body mass index (weight in kg/(height in m)²)
+- **Diabetes Pedigree Function**: Diabetes family history
+- **Age**: Age in years
+- **Outcome**: Target variable (0 = No Diabetes, 1 = Diabetes)
 
 ## Requirements
 ```
@@ -35,8 +55,8 @@ imbalanced-learn>=0.9.0
 ## Installation
 1. Clone the repository:
 ```bash
-git clone https://github.com/Moustafawzy/Interpretable-Churn-Prediction-Using-Machine-Learning-.git
-cd Interpretable-Churn-Prediction-Using-Machine-Learning-
+git clone https://github.com/Moustafawzy/diabetes-prediction-project-for-detecting-pregnancy.git
+cd diabetes-prediction-project-for-detecting-pregnancy
 ```
 
 2. Install required packages:
@@ -55,33 +75,68 @@ python diabetes_prediction.py
 ```
 
 The script will:
-1. Load and explore the diabetes dataset
-2. Perform data visualization and correlation analysis
-3. Train multiple machine learning models
-4. Compare model performance
-5. Provide an interactive interface for new patient predictions
+1. **Load and explore** the diabetes dataset with comprehensive statistics
+2. **Generate visualizations** including correlation analysis, feature distributions, and age analysis
+3. **Train multiple models** with balanced data using oversampling
+4. **Evaluate performance** with confusion matrices, ROC curves, and precision-recall curves
+5. **Compare models** with comprehensive metrics and visualizations
+6. **Analyze feature importance** for tree-based models
+7. **Provide interactive prediction** with risk assessment and probability scores
 
 ## Model Performance
 The project compares the performance of:
-- **Logistic Regression**: Baseline linear model
-- **Support Vector Machine (SVM)**: Kernel-based classification
-- **Random Forest**: Ensemble method with balanced class weights
-- **Gradient Boosting**: Advanced ensemble method
+- **Logistic Regression**: Baseline linear model with regularization
+- **Support Vector Machine (SVM)**: Kernel-based classification with probability estimates
+- **Random Forest**: Ensemble method with balanced class weights and feature importance
+- **Gradient Boosting**: Advanced ensemble method with optimized parameters
 
-## Features
-- **Data Visualization**: Correlation heatmaps, distribution plots, box plots
-- **Model Evaluation**: Confusion matrices, accuracy, recall, and F1-score
-- **Interactive Prediction**: Real-time patient data input and prediction
-- **Data Balancing**: Random oversampling to handle class imbalance
+### Evaluation Metrics
+- **Accuracy**: Overall prediction accuracy
+- **Precision**: True positives / (True positives + False positives)
+- **Recall**: True positives / (True positives + False negatives)
+- **F1-Score**: Harmonic mean of precision and recall
+- **ROC AUC**: Area under the Receiver Operating Characteristic curve
+- **PR AUC**: Area under the Precision-Recall curve
+
+## Interactive Prediction Features
+- **Default Values**: Quick testing with pre-filled values
+- **Risk Assessment**: Probability-based risk categorization (Low, Moderate, High, Very High)
+- **Patient Summary**: Key patient metrics display
+- **Multiple Predictions**: Continuous prediction mode for multiple patients
+
+## Generated Files
+After running the script, the following visualization files will be created:
+```
+📊 Generated Visualizations:
+- correlation_heatmap.png
+- outcome_distribution.png
+- feature_distributions.png
+- age_analysis.png
+- glucose_analysis.png
+- confusion_matrix_*.png (for each model)
+- roc_curve_*.png (for probability-based models)
+- pr_curve_*.png (for probability-based models)
+- model_comparison.png
+- feature_importance.png
+```
 
 ## Project Structure
 ```
 diabetes-prediction-project/
-├── diabetes_prediction.py    # Main application script
+├── diabetes_prediction.py    # Enhanced main application script
 ├── requirements.txt          # Python dependencies
-├── README.md                # Project documentation
+├── README.md                # Comprehensive project documentation
+├── LICENSE                  # MIT License
 └── diabetes.csv             # Dataset (not included in repo)
 ```
+
+## Key Enhancements
+- **Enhanced Visualizations**: 15+ professional-grade plots with consistent styling
+- **Comprehensive Metrics**: ROC curves, precision-recall curves, and detailed classification reports
+- **Feature Importance**: Analysis of feature contributions for tree-based models
+- **Risk Assessment**: Probability-based risk categorization with visual indicators
+- **Improved UX**: Better user interface with default values and clear feedback
+- **Professional Styling**: Consistent color schemes and formatting throughout
 
 ## Author
 **Mustafa Wzy**
@@ -96,4 +151,5 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 ## Acknowledgments
 - Pima Indians Diabetes Database
 - Scikit-learn community
-- Python data science ecosystem 
+- Python data science ecosystem
+- Matplotlib and Seaborn visualization libraries 
