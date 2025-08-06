@@ -13,22 +13,48 @@ This project implements a comprehensive machine learning system for diabetes pre
 - **Feature Importance Analysis**: Visual analysis of feature contributions
 - **Risk Level Assessment**: Probability-based risk categorization
 
-## Visualizations Included
-The project generates the following visualizations:
+## 📊 **Project Visualizations**
 
-### Data Analysis Visualizations
-- **Correlation Heatmap**: Feature correlation analysis
-- **Outcome Distribution**: Pie chart showing diabetes vs non-diabetes distribution
-- **Feature Distributions**: Violin plots showing feature distributions by outcome
-- **Age Analysis**: Histograms, boxplots, and age group analysis
-- **Glucose Analysis**: Scatter plots showing relationships between key features
+### **Data Analysis Visualizations**
 
-### Model Evaluation Visualizations
-- **Confusion Matrices**: For each model with clear labeling
-- **ROC Curves**: With AUC scores for probability-based models
-- **Precision-Recall Curves**: With AUC scores for imbalanced data evaluation
-- **Model Comparison**: Bar charts comparing all metrics across models
-- **Feature Importance**: Bar plots showing feature contributions for tree-based models
+#### 1. Correlation Heatmap
+![Correlation Heatmap](demo_visualizations.png)
+*Feature correlation analysis showing relationships between all variables in the dataset*
+
+#### 2. Diabetes Outcome Distribution
+![Outcome Distribution](demo_visualizations.png)
+*Pie chart showing the distribution of diabetes vs non-diabetes cases in the dataset*
+
+#### 3. Feature Distributions by Outcome
+![Feature Distributions](demo_visualizations.png)
+*Violin plots showing how each feature differs between diabetes and non-diabetes patients*
+
+#### 4. Age Analysis
+![Age Analysis](demo_visualizations.png)
+*Comprehensive age analysis including histograms, boxplots, and age group distributions*
+
+#### 5. Glucose and BMI Relationships
+![Glucose Analysis](demo_visualizations.png)
+*Scatter plots showing relationships between key features like Glucose vs BMI and Age vs Glucose*
+
+### **Model Evaluation Visualizations**
+
+#### 6. Model Performance Comparison
+![Model Comparison](demo_visualizations.png)
+*Bar charts comparing accuracy, precision, recall, and F1-scores across all models*
+
+#### 7. Feature Importance Analysis
+![Feature Importance](demo_feature_importance.png)
+*Bar plots showing the relative importance of each feature in tree-based models*
+
+#### 8. Confusion Matrices
+*Detailed confusion matrices for each model showing true positives, false positives, true negatives, and false negatives*
+
+#### 9. ROC Curves
+*Receiver Operating Characteristic curves with AUC scores for probability-based models*
+
+#### 10. Precision-Recall Curves
+*Precision-Recall curves with AUC scores for evaluating performance on imbalanced datasets*
 
 ## Dataset
 The project uses the Pima Indians Diabetes Database which includes:
@@ -124,9 +150,13 @@ After running the script, the following visualization files will be created:
 ```
 diabetes-prediction-project/
 ├── diabetes_prediction.py    # Enhanced main application script
+├── demo.py                   # Demo script with sample data
+├── upload_to_github.py       # GitHub upload helper
 ├── requirements.txt          # Python dependencies
 ├── README.md                # Comprehensive project documentation
 ├── LICENSE                  # MIT License
+├── demo_visualizations.png   # Sample visualizations
+├── demo_feature_importance.png # Feature importance visualization
 └── diabetes.csv             # Dataset (not included in repo)
 ```
 
